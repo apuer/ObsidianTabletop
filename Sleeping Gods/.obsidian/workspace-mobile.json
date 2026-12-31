@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Локации.md",
+                "file": "Судовой журнал.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Локации"
+              "title": "Судовой журнал"
             }
           }
         ]
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Локации.md",
+            "file": "Судовой журнал.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Локации.md",
+            "file": "Судовой журнал.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -153,7 +153,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Локации.md",
+            "file": "Судовой журнал.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -178,8 +178,8 @@
   },
   "active": "8eb8a1144e3d25db",
   "lastOpenFiles": [
-    "Судовой журнал.md",
+    "Локации.md",
     "Ключевые слова.md",
-    "Локации.md"
+    "Судовой журнал.md"
   ]
 }
