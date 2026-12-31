@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Судовой журнал.md",
+                "file": "Ключевые слова.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Судовой журнал"
+              "title": "Ключевые слова"
             }
           }
         ]
@@ -178,8 +178,9 @@
   },
   "active": "8eb8a1144e3d25db",
   "lastOpenFiles": [
+    "Квесты.md",
+    "Судовой журнал.md",
     "Локации.md",
-    "Ключевые слова.md",
-    "Судовой журнал.md"
+    "Ключевые слова.md"
   ]
 }
